@@ -3,7 +3,7 @@ import { useMutation, useQueryClient } from '@tanstack/react-query';
 import type { RegistrySource, SourceInput } from '@productiveme/api-client';
 import { toApiDomainId, useApi } from '../lib/api.js';
 import { domains } from '../types.js';
-import { primaryButton } from './bits.js';
+import { primaryButton } from './Bits.js';
 
 const kinds = [
   { id: 'github', label: 'GitHub repository' },

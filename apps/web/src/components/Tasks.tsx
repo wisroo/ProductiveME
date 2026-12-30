@@ -5,7 +5,7 @@ import { toApiDomainId, useApi } from '../lib/api.js';
 import { adjacentWeek } from '../lib/week.js';
 import { domains, type DomainId } from '../types.js';
 import QuerySection from './QuerySection.js';
-import { primaryButton } from './bits.js';
+import { primaryButton } from './Bits.js';
 
 function taskError(error: unknown): string {
   return error instanceof Error ? error.message : 'Task request failed.';

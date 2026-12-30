@@ -41,7 +41,7 @@ ProductiveME/
 
 ## 이름
 
-- 폴더는 kebab-case, React 컴포넌트 파일은 PascalCase, 새 TypeScript 파일은 kebab-case로 짓는다. `packages/core/src/signals`는 기존 camelCase를 따른다.
+- 폴더와 TypeScript 파일은 kebab-case, React 컴포넌트 파일(`.tsx`)은 PascalCase로 짓는다. 진입점 `main.tsx`는 예외다.
 - 코드와 API의 영역 ID는 `career`, `finance`, `personal-data`, `life`를 그대로 쓴다. `tools`는 소스 등록에만 쓴다.
 
 ## 변경할 때

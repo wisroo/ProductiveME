@@ -7,7 +7,7 @@ import {
   eyebrow,
   ghostButton,
   primaryButton,
-} from './bits.js';
+} from './Bits.js';
 
 type ReviewProps = {
   mode: ReviewMode;

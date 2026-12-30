@@ -4,7 +4,7 @@ import type { Task } from '@productiveme/api-client';
 import { toApiDomainId, useApi } from '../lib/api.js';
 import { shiftDate, weekOfDate } from '../lib/week.js';
 import QuerySection from './QuerySection.js';
-import { ProgressBar } from './bits.js';
+import { ProgressBar } from './Bits.js';
 import { domains } from '../types.js';
 
 const monthLabel = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });

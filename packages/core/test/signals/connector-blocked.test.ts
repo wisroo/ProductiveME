@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { RegistryEntry, Snapshot } from '../../src/types.js';
-import { connectorBlocked } from '../../src/signals/connectorBlocked.js';
+import { connectorBlocked } from '../../src/signals/connector-blocked.js';
 
 const ENTRY: RegistryEntry = {
   id: 'career-repo',

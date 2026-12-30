@@ -4,7 +4,7 @@ import type { FinanceInput } from '@productiveme/api-client';
 import { useApi } from '../lib/api.js';
 import { localDate } from '../lib/week.js';
 import QuerySection from './QuerySection.js';
-import { primaryButton, ProgressBar } from './bits.js';
+import { primaryButton, ProgressBar } from './Bits.js';
 
 const fields = [
   ['investments', 'Investments', 'accent'], ['cash', 'Cash', 'done'], ['savings', 'Savings', 'parked'], ['other', 'Other assets', 'due'],

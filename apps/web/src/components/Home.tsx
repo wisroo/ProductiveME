@@ -1,6 +1,6 @@
 import { domains, type DomainId } from '../types.js';
 import { useDomainRollups, useHomeStatus, useSignals, useSnapshots, toApiDomainId } from '../lib/api.js';
-import { eyebrow, fill, primaryButton, ProgressBar } from './bits.js';
+import { eyebrow, fill, primaryButton, ProgressBar } from './Bits.js';
 import QuerySection from './QuerySection.js';
 
 type HomeProps = {
