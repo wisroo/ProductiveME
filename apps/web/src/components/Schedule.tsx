@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import type { LifeDay, LifeWeek, SlotActual, SlotPlan, Task, WeekPlan } from '@productiveme/api-client';
+import type { LifeDay, LifeWeek, SlotActual, SlotPlan, Task, WeekPlan } from '../lib/api-client.js';
 import { toApiDomainId, useApi, useHomeStatus } from '../lib/api.js';
 import { WeeklyTasks } from './Tasks.js';
 import QuerySection from './QuerySection.js';
-import { ProgressBar } from './bits.js';
+import { ProgressBar } from './Bits.js';
 import { domains } from '../types.js';
 
 const days: LifeDay[] = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];

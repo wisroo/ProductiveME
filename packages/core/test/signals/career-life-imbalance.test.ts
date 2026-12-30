@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { RegistryEntry, Snapshot, SnapshotItem } from '../../src/types.js';
-import { careerLifeImbalance } from '../../src/signals/careerLifeImbalance.js';
+import { careerLifeImbalance } from '../../src/signals/career-life-imbalance.js';
 
 const NOW = '2026-07-10T00:00:00Z';
 const RECENT = '2026-07-05T00:00:00Z';

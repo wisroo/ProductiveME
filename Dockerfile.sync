@@ -7,6 +7,7 @@ RUN corepack enable && corepack prepare pnpm@10.12.1 --activate
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY apps/sync ./apps/sync
 COPY packages/core ./packages/core
+COPY packages/sources ./packages/sources
 RUN pnpm install --frozen-lockfile --prod --filter @productiveme/sync...
 RUN mkdir -p /app/snapshots && chown node:node /app/snapshots
 

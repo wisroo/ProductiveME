@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { RegistryEntry, Snapshot } from '../../src/types.js';
-import { reviewDue } from '../../src/signals/reviewDue.js';
+import { reviewDue } from '../../src/signals/review-due.js';
 
 const NOW = '2026-07-10T00:00:00Z';
 

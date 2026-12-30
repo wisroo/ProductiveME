@@ -3,7 +3,6 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "exports": { "./connectors": "./src/connectors.ts", "./run": "./src/sync.ts", "./registry": "./src/registry-store.ts" },
   "scripts": {
     "sync": "node --import tsx src/main.ts",
     "test": "vitest run",
@@ -11,8 +10,8 @@
   },
   "dependencies": {
     "@productiveme/core": "workspace:*",
-    "tsx": "^4.0.0",
-    "zod": "^3.25.76"
+    "@productiveme/sources": "workspace:*",
+    "tsx": "^4.0.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

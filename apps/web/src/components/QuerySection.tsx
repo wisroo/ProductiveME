@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { ghostButton } from './bits.js';
+import { ghostButton } from './Bits.js';
 
 type QuerySectionProps = {
   title: string;

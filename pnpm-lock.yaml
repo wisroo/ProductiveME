@@ -26,9 +26,9 @@ importers:
       '@productiveme/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@productiveme/sync':
+      '@productiveme/sources':
         specifier: workspace:*
-        version: link:../sync
+        version: link:../../packages/sources
       fastify:
         specifier: ^5.0.0
         version: 5.12.7
@@ -54,12 +54,12 @@ importers:
       '@productiveme/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@productiveme/sources':
+        specifier: workspace:*
+        version: link:../../packages/sources
       tsx:
         specifier: ^4.0.0
         version: 4.23.15
-      zod:
-        specifier: ^3.25.76
-        version: 3.25.76
     devDependencies:
       '@types/node':
         specifier: ^22.0.0
@@ -70,9 +70,6 @@ importers:
 
   apps/web:
     dependencies:
-      '@productiveme/api-client':
-        specifier: workspace:*
-        version: link:../../packages/api-client
       '@tanstack/react-query':
         specifier: ^5.105.0
         version: 5.105.0(@types/react@19.2.17)(react@19.2.8)
@@ -111,12 +108,6 @@ importers:
         specifier: ^3.2.7
         version: 3.2.7(@types/node@22.20.1)(jsdom@29.1.1)(tsx@4.23.15)(yaml@2.9.0)
 
-  packages/api-client:
-    devDependencies:
-      typescript:
-        specifier: ^5.8.3
-        version: 5.9.3
-
   packages/core:
     dependencies:
       yaml:
@@ -124,6 +115,22 @@ importers:
         version: 2.9.0
       zod:
         specifier: ^3.25.67
+        version: 3.25.76
+    devDependencies:
+      '@types/node':
+        specifier: ^22.0.0
+        version: 22.20.1
+      vitest:
+        specifier: ^3.2.0
+        version: 3.2.7(@types/node@22.20.1)(jsdom@29.1.1)(tsx@4.23.15)(yaml@2.9.0)
+
+  packages/sources:
+    dependencies:
+      '@productiveme/core':
+        specifier: workspace:*
+        version: link:../core
+      zod:
+        specifier: ^3.25.76
         version: 3.25.76
     devDependencies:
       '@types/node':

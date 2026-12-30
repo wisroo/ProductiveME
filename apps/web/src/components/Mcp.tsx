@@ -1,6 +1,6 @@
 import { mcp, mcpServers } from '../data/mock.js';
 import type { McpStatus } from '../types.js';
-import { DomainHeading, fill, ink } from './bits.js';
+import { DomainHeading, fill, ink } from './Bits.js';
 
 const statusTone: Readonly<Record<McpStatus, 'done' | 'blocked' | 'parked'>> = {
   connected: 'done',

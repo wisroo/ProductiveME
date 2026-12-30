@@ -1,10 +1,10 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
-import type { RegistrySource } from '@productiveme/api-client';
+import type { RegistrySource } from '../lib/api-client.js';
 import { useState } from 'react';
 import { toApiDomainId, useApi, useRegistry, useSourceHealth } from '../lib/api.js';
 import { domains, type DomainId } from '../types.js';
 import SourceDialog from './SourceDialog.js';
-import { primaryButton } from './bits.js';
+import { primaryButton } from './Bits.js';
 import QuerySection from './QuerySection.js';
 
 const syncedDate = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeStyle: 'short' });

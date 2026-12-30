@@ -2,9 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseRegistry } from '@productiveme/core';
-import { createConnectors } from './connectors.js';
-import { readConfiguredSources } from './registry-store.js';
-import { runSync } from './sync.js';
+import { createConnectors, readConfiguredSources, runSync } from '@productiveme/sources';
 
 export const DEFAULT_REPO_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../../..');
 
