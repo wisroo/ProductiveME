@@ -1,6 +1,6 @@
 import { createContext, useContext } from 'react';
 import { useQuery } from '@tanstack/react-query';
-import { createApiClient } from '@productiveme/api-client';
+import { createApiClient } from './api-client.js';
 import type { DomainId } from '../types.js';
 
 const domainApiIds: Record<DomainId, 'career' | 'finance' | 'personal-data' | 'life'> = {

@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { createApiClient } from '@productiveme/api-client';
+import { createApiClient } from './api-client.js';
 
 describe('generated API client URLs', () => {
   it('preserves the configured /api prefix', async () => {

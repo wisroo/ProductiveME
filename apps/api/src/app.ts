@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import type { Writable } from 'node:stream';
 import Fastify from 'fastify';
-import { initializeRegistryStore, mergeRegistry } from '@productiveme/sync/registry';
+import { initializeRegistryStore, mergeRegistry } from '@productiveme/sources';
 import swagger from '@fastify/swagger';
 import { computeSignals, DOMAIN_IDS, SOURCE_DOMAIN_IDS, parseRegistry, type RegistryEntry, type Snapshot } from '@productiveme/core';
 import { createInference, InferenceError, parseInferenceConfig, type InferenceProvider } from './inference.js';

@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { expect, it } from 'vitest';
 import { buildApp } from '../src/app.js';
-import { readConfiguredSources } from '@productiveme/sync/registry';
+import { readConfiguredSources } from '@productiveme/sources';
 
 it('shares source registration with Sync, refreshes without restart, and keeps snapshots when removing a source', async () => {
   const dir = await mkdtemp(join(tmpdir(), 'productiveme-registry-write-'));

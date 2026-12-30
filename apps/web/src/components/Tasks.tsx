@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { ApiRequestError, type Task, type TaskInput } from '@productiveme/api-client';
+import { ApiRequestError, type Task, type TaskInput } from '../lib/api-client.js';
 import { toApiDomainId, useApi } from '../lib/api.js';
 import { adjacentWeek } from '../lib/week.js';
 import { domains, type DomainId } from '../types.js';

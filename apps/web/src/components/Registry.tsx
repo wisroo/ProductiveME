@@ -1,5 +1,5 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
-import type { RegistrySource } from '@productiveme/api-client';
+import type { RegistrySource } from '../lib/api-client.js';
 import { useState } from 'react';
 import { toApiDomainId, useApi, useRegistry, useSourceHealth } from '../lib/api.js';
 import { domains, type DomainId } from '../types.js';

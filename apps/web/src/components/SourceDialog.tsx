@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
-import type { RegistrySource, SourceInput } from '@productiveme/api-client';
+import type { RegistrySource, SourceInput } from '../lib/api-client.js';
 import { toApiDomainId, useApi } from '../lib/api.js';
 import { domains } from '../types.js';
 import { primaryButton } from './Bits.js';

@@ -1,7 +1,6 @@
 import { mkdir } from 'node:fs/promises';
 import { join, dirname, resolve } from 'node:path';
-import { createConnectors } from '@productiveme/sync/connectors';
-import { runSync } from '@productiveme/sync/run';
+import { createConnectors, runSync } from '@productiveme/sources';
 import { fileURLToPath } from 'node:url';
 import { buildApp } from './app.js';
 import { parseApiRuntimeConfig, registerGracefulShutdown } from './runtime.js';

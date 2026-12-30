@@ -2,7 +2,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { ReviewApiError, type ApiClient, type ReviewEntry, type SavedReviewDraft } from '@productiveme/api-client';
+import { ReviewApiError, type ApiClient, type ReviewEntry, type SavedReviewDraft } from '../lib/api-client.js';
 import { ApiContext } from '../lib/api.js';
 import type { ReviewMode } from '../types.js';
 import Review from './Review.js';

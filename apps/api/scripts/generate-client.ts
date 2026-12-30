@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from 'node:fs/promises';
+import { writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { buildApp } from '../src/app.js';
 
@@ -11,7 +11,6 @@ try {
   await app.ready();
   const openapi = app.swagger();
   await writeFile(resolve(process.cwd(), 'openapi.json'), `${JSON.stringify(openapi, null, 2)}\n`);
-  await mkdir(resolve(projectRoot, 'packages/api-client/src'), { recursive: true });
 } finally {
   await app.close();
 }

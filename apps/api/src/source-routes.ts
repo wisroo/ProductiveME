@@ -1,7 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import type { DatabaseSync } from 'node:sqlite';
 import { SOURCE_DOMAIN_IDS, type SourceDomain, type RegistryEntry } from '@productiveme/core';
-import { normalizedConnectorLocator } from '@productiveme/sync/connectors';
+import { normalizedConnectorLocator } from '@productiveme/sources';
 import type { FastifyInstance } from 'fastify';
 
 const connectors = ['github', 'notion', 'notion-data-source', 'managed-folder', 'link'] as const;

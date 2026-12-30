@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useQueries } from '@tanstack/react-query';
-import type { Task } from '@productiveme/api-client';
+import type { Task } from '../lib/api-client.js';
 import { toApiDomainId, useApi } from '../lib/api.js';
 import { shiftDate, weekOfDate } from '../lib/week.js';
 import QuerySection from './QuerySection.js';

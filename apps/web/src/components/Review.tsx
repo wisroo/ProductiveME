@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { ReviewApiError, type ReviewDraft, type ReviewEntry, type SavedReviewDraft } from '@productiveme/api-client';
+import { ReviewApiError, type ReviewDraft, type ReviewEntry, type SavedReviewDraft } from '../lib/api-client.js';
 import { toApiDomainId, useApi, useHomeStatus } from '../lib/api.js';
 import { domains, type ReviewMode } from '../types.js';
 import {

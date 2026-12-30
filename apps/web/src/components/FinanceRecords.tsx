@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import type { FinanceInput } from '@productiveme/api-client';
+import type { FinanceInput } from '../lib/api-client.js';
 import { useApi } from '../lib/api.js';
 import { localDate } from '../lib/week.js';
 import QuerySection from './QuerySection.js';

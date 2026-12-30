@@ -4,7 +4,6 @@ import { join } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import type { RegistryEntry, Snapshot } from '@productiveme/core';
 import { runSync } from '../src/sync.js';
-import { loadLatestSnapshots } from '../../api/src/snapshots.js';
 
 const fetchedAt = '2026-10-26T04:00:00.000Z';
 const entry = (id: string): RegistryEntry => ({ id, name: id, kind: 'tool', domain: 'career', locator: 'x', connector: 'test' });
@@ -17,7 +16,7 @@ afterEach(async () => {
 });
 
 describe('runSync', () => {
-  it('runs connectors concurrently and stores API-readable snapshots despite an isolated failure', async () => {
+  it('runs connectors concurrently and stores snapshots despite an isolated failure', async () => {
     tempDir = await mkdtemp(join(tmpdir(), 'productiveme-sync-'));
     let active = 0;
     let maxActive = 0;
@@ -37,7 +36,6 @@ describe('runSync', () => {
     expect(snapshots[1]).toMatchObject({ entryId: 'two', fetchedAt, items: [], error: 'connector failed' });
     const saved = JSON.parse(await readFile(join(tempDir, 'snapshots', 'one', `${fetchedAt}.json`), 'utf8')) as Snapshot;
     expect(saved).toEqual(ok('one'));
-    expect(await loadLatestSnapshots(join(tempDir, 'snapshots'), [entry('one')])).toEqual([saved]);
   });
 
   it('turns malformed connector output into valid per-entry error snapshots', async () => {

@@ -15,17 +15,17 @@ ProductiveME/
 │   │   ├── src/
 │   │   ├── test/
 │   │   └── openapi.json   # 생성 파일
-│   ├── sync/              # 외부 소스 커넥터와 수집 CLI (API도 커넥터를 사용)
+│   ├── sync/              # 수집 실행 명령
 │   │   ├── src/
 │   │   └── test/
-│   └── web/               # React 화면 (서버 데이터는 api-client로만 접근)
+│   └── web/               # React 화면 (서버 데이터는 lib/api-client.ts로만 접근)
 │       └── src/
 │           ├── components/  # 화면과 컴포넌트, 테스트는 같은 폴더
-│           ├── lib/         # API 연결과 날짜 계산
+│           ├── lib/         # API 클라이언트, 생성한 API 타입, 날짜 계산
 │           └── styles/      # 디자인 토큰
 ├── packages/              # 앱이 함께 쓰는 코드
 │   ├── core/              # 도메인 타입, registry 검증, 신호 규칙 (다른 워크스페이스에 의존하지 않음)
-│   └── api-client/        # OpenAPI에서 생성한 타입과 웹용 클라이언트
+│   └── sources/           # GitHub·Notion·폴더 연동, 수집 실행, 스냅샷 저장
 ├── docs/
 │   ├── adr/               # 구조 결정 기록
 │   ├── mockups/           # 화면 시안
@@ -46,11 +46,12 @@ ProductiveME/
 
 ## 변경할 때
 
-- API 스키마를 바꾸면 `pnpm --filter @productiveme/api generate:client`를 실행한다. `apps/api/openapi.json`과 `packages/api-client/src/openapi.d.ts`는 직접 고치지 않는다.
+- API 스키마를 바꾸면 `pnpm --filter @productiveme/api generate:client`를 실행한다. `apps/api/openapi.json`과 `apps/web/src/lib/openapi.d.ts`는 직접 고치지 않는다.
+- `apps`끼리는 서로 import하지 않는다. 함께 쓰는 코드는 `packages`에 둔다.
 - 외부 서비스는 REST API를 직접 호출하는 커넥터로 붙이고, 원본에는 쓰지 않는다.
 - 커넥터를 추가할 때 함께 확인할 곳:
-  - `apps/sync/src/connectors.ts`: 주소 검증과 커넥터 등록
-  - `apps/sync/src/sync.ts`: 외부에 노출해도 되는 오류 문구
+  - `packages/sources/src/connectors.ts`: 주소 검증과 커넥터 등록
+  - `packages/sources/src/sync.ts`: 외부에 노출해도 되는 오류 문구
   - `apps/api/src/source-routes.ts`: 등록 허용 목록
   - `apps/web/src/components/SourceDialog.tsx`: 등록 화면
   - 토큰이 필요하면 `apps/sync/src/cli.ts`, `apps/api/src/main.ts`, `compose.yaml`, `.env.example`
